@@ -1,0 +1,26 @@
+project:
+  type: book
+
+book:
+  title: "Sistmas operativos y redes para Segundo de Bachillerato"
+  author: "Christopher Jara"
+  date: "22-09-2025"
+  page-footer: "profeChrisJara - Sistmas operativos y redes"
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - summary.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+
+
+
